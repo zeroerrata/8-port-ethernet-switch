@@ -1,0 +1,17 @@
+ref,part,class,mark,expected,side,x_mm,y_mm,lcsc,crop,chain
+C1,MVK25V100M6.3*8 6.3TP,pcap,black bar / half-moon on the top at the - side (base chamfers at +),+ (pad 1) on the left end (at the silk mark),top,133.0,21.4,C346943,"export/pcb_top.png around (133.0, 21.4) mm, box 130.0..136.0 x 18.4..24.4",OK
+D1,SS34,diode,band at the cathode,cathode (pad 1) on the right end (at the silk mark),top,129.0,10.0,C8678,"export/pcb_top.png around (129.0, 10.0) mm, box 126.0..132.0 x 7.0..13.0",OK
+D2,SMAJ15A,diode,band at the cathode,cathode (pad 1) on the top end (at the silk mark),top,126.4,15.5,C113958,"export/pcb_top.png around (126.4, 15.5) mm, box 123.4..129.4 x 12.5..18.5",OK
+D3,KT-0603G,led,"cathode mark on the body (green T, dot, notch or corner cut at the cathode: maker's drawing)",cathode (pad 1) on the right end (at the silk mark),top,97.0,16.3,C12624,"export/pcb_top.png around (97.0, 16.3) mm, box 94.0..100.0 x 13.3..19.3",OK
+U1,KSZ8997,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,81.0,38.0,C639496,"export/pcb_top.png around (81.0, 38.0) mm, box 78.0..84.0 x 35.0..41.0",OK
+U2,TPS54202DDCR,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the upper left (at the silk mark),top,115.0,22.0,C191884,"export/pcb_top.png around (115.0, 22.0) mm, box 112.0..118.0 x 19.0..25.0",OK
+U3,TPS54202DDCR,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the upper left (at the silk mark),top,115.0,9.0,C191884,"export/pcb_top.png around (115.0, 9.0) mm, box 112.0..118.0 x 6.0..12.0",OK
+U4,TLV803SDBZR,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the upper left (keyed by the land pattern),top,90.0,25.6,C132016,"export/pcb_top.png around (90.0, 25.6) mm, box 87.0..93.0 x 22.6..28.6",OK
+U11,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,11.06,63.73,C40960,"export/pcb_top.png around (11.1, 63.7) mm, box 8.1..14.1 x 60.7..66.7",OK
+U12,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,30.06,63.73,C40960,"export/pcb_top.png around (30.1, 63.7) mm, box 27.1..33.1 x 60.7..66.7",OK
+U13,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,49.06,63.73,C40960,"export/pcb_top.png around (49.1, 63.7) mm, box 46.1..52.1 x 60.7..66.7",OK
+U14,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,68.06,63.73,C40960,"export/pcb_top.png around (68.1, 63.7) mm, box 65.1..71.1 x 60.7..66.7",OK
+U15,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,87.06,63.73,C40960,"export/pcb_top.png around (87.1, 63.7) mm, box 84.1..90.1 x 60.7..66.7",OK
+U16,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,106.06,63.73,C40960,"export/pcb_top.png around (106.1, 63.7) mm, box 103.1..109.1 x 60.7..66.7",OK
+U17,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,125.06,63.73,C40960,"export/pcb_top.png around (125.1, 63.7) mm, box 122.1..128.1 x 60.7..66.7",OK
+U18,RClamp0524PATCT,ic,"pin-1 dot, bevel or notch at pin 1",pin 1 at the lower left (at the silk mark),top,144.06,63.73,C40960,"export/pcb_top.png around (144.1, 63.7) mm, box 141.1..147.1 x 60.7..66.7",OK

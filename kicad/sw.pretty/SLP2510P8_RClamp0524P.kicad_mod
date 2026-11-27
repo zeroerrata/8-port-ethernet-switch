@@ -1,0 +1,151 @@
+(footprint "SLP2510P8_RClamp0524P"
+	(version 20260206)
+	(generator "zeroerrata")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Semtech SLP2510P8 (RClamp0524P), 2.5 x 1.0 mm, 0.5 mm pitch flow-through (LCSC C40960 land pattern on an exact grid; GND pads 3 / 8 0.30 mm wide)")
+	(property "Reference" "REF**"
+		(at 0 -1.980186 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SLP2510P8_L2.5-W1.0-P0.50-BL"
+		(at 0 1.980187 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -1.400048 0.839978)
+		(end -1.3589 0.839978)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+	)
+	(fp_circle
+		(center -0.999998 0.440182)
+		(end -0.94996 0.440182)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Cmts.User")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25001 -0.499999) (xy 1.25001 -0.499999) (xy 1.25001 0.499999) (xy -1.25001 0.499999)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1 0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "2c3462dd-e042-5f48-a829-52053e21f154")
+	)
+	(pad "10" smd rect
+		(at -1 -0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "841b50df-132d-5db9-abda-4cc48ecc8f5c")
+	)
+	(pad "2" smd rect
+		(at -0.5 0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "d8b1246d-ea3a-572a-839d-6d07e51d7005")
+	)
+	(pad "9" smd rect
+		(at -0.5 -0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "018edf60-0fca-5730-a968-001abdf452f6")
+	)
+	(pad "3" smd rect
+		(at 0 0.44)
+		(size 0.3 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "6d913d87-329e-54da-b12b-4e25ac60af1f")
+	)
+	(pad "8" smd rect
+		(at 0 -0.44)
+		(size 0.3 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1f0a80dc-7187-5899-ac76-13fb9839f65b")
+	)
+	(pad "4" smd rect
+		(at 0.5 0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "bed9d8e1-a340-5feb-ad4e-cd47579061b0")
+	)
+	(pad "7" smd rect
+		(at 0.5 -0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "5468e03d-5b5a-5ece-a773-27f97e5ed762")
+	)
+	(pad "5" smd rect
+		(at 1 0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f2b98f3b-7995-5dfd-8822-5077bcbbce20")
+	)
+	(pad "6" smd rect
+		(at 1 -0.44)
+		(size 0.2 0.68)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e43eefb4-e146-54cd-85b4-c879cae52b60")
+	)
+	(embedded_fonts no)
+)

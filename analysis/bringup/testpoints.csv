@@ -1,0 +1,101 @@
+net,class,target,kind,side,x_mm,y_mm,size_mm
++12V_IN,power / ground,TP1.1,test point,F,123.6,4.0,1.0
++2V15,power / ground,TP3.1,test point,F,93.0,13.0,1.0
++2V15_A,power / ground,J7.5,through-hole pad,F,129.14,72.73,1.5
++2V15_PLL,power / ground,FB2.2,component pad,F,65.0,34.237,0.425
++3V3,power / ground,TP2.1,test point,F,91.0,20.5,1.0
+/Power/VIN_FUSED,power / ground,D1.2,component pad,F,127.0,10.0,0.95
+/Power/VIN_JACK,power / ground,J9.4,through-hole pad,F,140.3,13.8,1.5
+/Power/VIN_PROT,power / ground,D2.1,component pad,F,126.4,13.5,0.95
+GND,power / ground,TP4.1,test point,F,125.0,25.0,1.0
+Net-(U1B-RST#),critical,U4.2,component pad,F,89.062,26.55,0.6
+Net-(U2-BOOT),critical,U2.6,component pad,F,116.138,21.05,0.6
+Net-(U3-BOOT),critical,U3.6,component pad,F,116.138,8.05,0.6
+/Ports 1-4/LED1_LINK,signal,J1.10,through-hole pad,F,10.415,83.99,1.5
+/Ports 1-4/LED1_SPD,signal,J1.11,through-hole pad,F,18.585,83.99,1.5
+/Ports 1-4/LED2_LINK,signal,J2.10,through-hole pad,F,29.415,83.99,1.5
+/Ports 1-4/LED2_SPD,signal,J2.11,through-hole pad,F,37.585,83.99,1.5
+/Ports 1-4/LED3_LINK,signal,J3.10,through-hole pad,F,48.415,83.99,1.5
+/Ports 1-4/LED3_SPD,signal,J3.11,through-hole pad,F,56.585,83.99,1.5
+/Ports 1-4/LED4_LINK,signal,J4.10,through-hole pad,F,67.415,83.99,1.5
+/Ports 1-4/LED4_SPD,signal,J4.11,through-hole pad,F,75.585,83.99,1.5
+/Ports 1-4/MDI1_RX_N,signal,J1.2,through-hole pad,F,11.32,70.19,1.5
+/Ports 1-4/MDI1_RX_P,signal,J1.1,through-hole pad,F,10.06,72.73,1.5
+/Ports 1-4/MDI1_TX_N,signal,J1.6,through-hole pad,F,16.4,70.19,1.5
+/Ports 1-4/MDI1_TX_P,signal,J1.3,through-hole pad,F,12.6,72.73,1.5
+/Ports 1-4/MDI2_RX_N,signal,J2.6,through-hole pad,F,35.4,70.19,1.5
+/Ports 1-4/MDI2_RX_P,signal,J2.3,through-hole pad,F,31.6,72.73,1.5
+/Ports 1-4/MDI2_TX_N,signal,J2.2,through-hole pad,F,30.32,70.19,1.5
+/Ports 1-4/MDI2_TX_P,signal,J2.1,through-hole pad,F,29.06,72.73,1.5
+/Ports 1-4/MDI3_RX_N,signal,J3.2,through-hole pad,F,49.32,70.19,1.5
+/Ports 1-4/MDI3_RX_P,signal,J3.1,through-hole pad,F,48.06,72.73,1.5
+/Ports 1-4/MDI3_TX_N,signal,J3.6,through-hole pad,F,54.4,70.19,1.5
+/Ports 1-4/MDI3_TX_P,signal,J3.3,through-hole pad,F,50.6,72.73,1.5
+/Ports 1-4/MDI4_RX_N,signal,J4.6,through-hole pad,F,73.4,70.19,1.5
+/Ports 1-4/MDI4_RX_P,signal,J4.3,through-hole pad,F,69.6,72.73,1.5
+/Ports 1-4/MDI4_TX_N,signal,J4.2,through-hole pad,F,68.32,70.19,1.5
+/Ports 1-4/MDI4_TX_P,signal,J4.1,through-hole pad,F,67.06,72.73,1.5
+/Ports 1-4/P1_CTRX,signal,J1.4,through-hole pad,F,13.86,70.19,1.5
+/Ports 1-4/P2_CTRX,signal,J2.5,through-hole pad,F,34.14,72.73,1.5
+/Ports 1-4/P3_CTRX,signal,J3.4,through-hole pad,F,51.86,70.19,1.5
+/Ports 1-4/P4_CTRX,signal,J4.5,through-hole pad,F,72.14,72.73,1.5
+/Ports 5-8/LED5_LINK,signal,J5.10,through-hole pad,F,86.415,83.99,1.5
+/Ports 5-8/LED5_SPD,signal,J5.11,through-hole pad,F,94.585,83.99,1.5
+/Ports 5-8/LED6_LINK,signal,J6.10,through-hole pad,F,105.415,83.99,1.5
+/Ports 5-8/LED6_SPD,signal,J6.11,through-hole pad,F,113.585,83.99,1.5
+/Ports 5-8/LED7_LINK,signal,J7.10,through-hole pad,F,124.415,83.99,1.5
+/Ports 5-8/LED7_SPD,signal,J7.11,through-hole pad,F,132.585,83.99,1.5
+/Ports 5-8/LED8_LINK,signal,J8.10,through-hole pad,F,143.415,83.99,1.5
+/Ports 5-8/LED8_SPD,signal,J8.11,through-hole pad,F,151.585,83.99,1.5
+/Ports 5-8/MDI5_RX_N,signal,J5.2,through-hole pad,F,87.32,70.19,1.5
+/Ports 5-8/MDI5_RX_P,signal,J5.1,through-hole pad,F,86.06,72.73,1.5
+/Ports 5-8/MDI5_TX_N,signal,J5.6,through-hole pad,F,92.4,70.19,1.5
+/Ports 5-8/MDI5_TX_P,signal,J5.3,through-hole pad,F,88.6,72.73,1.5
+/Ports 5-8/MDI6_RX_N,signal,J6.6,through-hole pad,F,111.4,70.19,1.5
+/Ports 5-8/MDI6_RX_P,signal,J6.3,through-hole pad,F,107.6,72.73,1.5
+/Ports 5-8/MDI6_TX_N,signal,J6.2,through-hole pad,F,106.32,70.19,1.5
+/Ports 5-8/MDI6_TX_P,signal,J6.1,through-hole pad,F,105.06,72.73,1.5
+/Ports 5-8/MDI7_RX_N,signal,J7.2,through-hole pad,F,125.32,70.19,1.5
+/Ports 5-8/MDI7_RX_P,signal,J7.1,through-hole pad,F,124.06,72.73,1.5
+/Ports 5-8/MDI7_TX_N,signal,J7.6,through-hole pad,F,130.4,70.19,1.5
+/Ports 5-8/MDI7_TX_P,signal,J7.3,through-hole pad,F,126.6,72.73,1.5
+/Ports 5-8/MDI8_RX_N,signal,J8.6,through-hole pad,F,149.4,70.19,1.5
+/Ports 5-8/MDI8_RX_P,signal,J8.3,through-hole pad,F,145.6,72.73,1.5
+/Ports 5-8/MDI8_TX_N,signal,J8.2,through-hole pad,F,144.32,70.19,1.5
+/Ports 5-8/MDI8_TX_P,signal,J8.1,through-hole pad,F,143.06,72.73,1.5
+/Ports 5-8/P5_CTRX,signal,J5.4,through-hole pad,F,89.86,70.19,1.5
+/Ports 5-8/P6_CTRX,signal,J6.5,through-hole pad,F,110.14,72.73,1.5
+/Ports 5-8/P7_CTRX,signal,J7.4,through-hole pad,F,127.86,70.19,1.5
+/Ports 5-8/P8_CTRX,signal,J8.5,through-hole pad,F,148.14,72.73,1.5
+/Power/SW_U2,signal,U2.2,component pad,F,113.862,22.0,0.6
+/Power/SW_U3,signal,U3.2,component pad,F,113.862,9.0,0.6
+CHASSIS,signal,J7.SH,through-hole pad,F,120.755,76.04,2.5
+Net-(D3-A),signal,D3.2,component pad,F,96.213,16.3,0.425
+Net-(U1A-ISET),signal,U1.19,component pad,F,80.75,46.084,0.28
+Net-(U1B-EN1P),signal,U1.60,component pad,F,92.084,33.75,0.28
+Net-(U1B-LED[1][0]),signal,U1.73,component pad,F,86.25,29.916,0.28
+Net-(U1B-LED[1][3]),signal,U1.71,component pad,F,87.25,29.916,0.28
+Net-(U1B-LED[2][0]),signal,U1.76,component pad,F,84.75,29.916,0.28
+Net-(U1B-LED[2][3]),signal,U1.74,component pad,F,85.75,29.916,0.28
+Net-(U1B-LED[3][0]),signal,U1.81,component pad,F,82.25,29.916,0.28
+Net-(U1B-LED[3][3]),signal,U1.79,component pad,F,83.25,29.916,0.28
+Net-(U1B-LED[4][0]),signal,U1.84,component pad,F,80.75,29.916,0.28
+Net-(U1B-LED[4][3]),signal,U1.82,component pad,F,81.75,29.916,0.28
+Net-(U1B-LED[5][0]),signal,U1.89,component pad,F,78.25,29.916,0.28
+Net-(U1B-LED[5][3]),signal,U1.87,component pad,F,79.25,29.916,0.28
+Net-(U1B-LED[6][0]),signal,U1.92,component pad,F,76.75,29.916,0.28
+Net-(U1B-LED[6][3]),signal,U1.90,component pad,F,77.75,29.916,0.28
+Net-(U1B-LED[7][0]),signal,U1.96,component pad,F,74.75,29.916,0.28
+Net-(U1B-LED[7][3]),signal,U1.93,component pad,F,76.25,29.916,0.28
+Net-(U1B-LED[8][0]),signal,U1.99,component pad,F,73.25,29.916,0.28
+Net-(U1B-LED[8][3]),signal,U1.97,component pad,F,74.25,29.916,0.28
+Net-(U1B-MODESEL[0]),signal,U1.104,component pad,F,69.916,32.25,0.28
+Net-(U1B-MODESEL[1]),signal,U1.103,component pad,F,69.916,31.75,0.28
+Net-(U1B-SCL),signal,U1.62,component pad,F,92.084,32.75,0.28
+Net-(U1B-SDA),signal,U1.61,component pad,F,92.084,33.25,0.28
+Net-(U1B-X1),signal,U1.106,component pad,F,69.916,33.25,0.28
+Net-(U1B-X2),signal,U1.107,component pad,F,69.916,33.75,0.28
+Net-(U2-EN),signal,U2.5,component pad,F,116.138,22.0,0.6
+Net-(U2-FB),signal,U2.4,component pad,F,116.138,22.95,0.6
+Net-(U3-EN),signal,U3.5,component pad,F,116.138,9.0,0.6
+Net-(U3-FB),signal,U3.4,component pad,F,116.138,9.95,0.6

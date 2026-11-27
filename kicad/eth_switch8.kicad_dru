@@ -1,0 +1,157 @@
+(version 1)
+# Fab minimums live in Board Setup > Constraints (JLCPCB standard + margin). These rules add intent.
+
+# --- power: never thinner than 0.3 mm, except a short neck-down into fine-pitch pads
+(rule "power_min_width"
+  (condition "A.NetClass == 'Power'")
+  (constraint track_width (min 0.3mm) (opt 0.5mm)))
+(rule "hv_clearance_outer"
+  (layer outer)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.6mm)))
+(rule "hv_clearance_inner"
+  (layer inner)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.3mm)))
+
+
+# --- mechanical: copper keeps away from NPTH (screw heads, bosses)
+(rule "npth_to_copper"
+  (condition "A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_clearance (min 0.4mm)))
+
+(rule "in1_gnd_plane_no_tracks"
+  (layer "In1.Cu")
+  (constraint disallow track))
+
+# Controlled nets stay on the outer layers over the In1 GND plane (In2 has power islands: no reference).
+(rule "hs_outer_only"
+  (layer inner)
+  (condition "A.NetClass == 'RF50' || A.NetClass == 'DIFF90' || A.NetClass == 'DIFF100' || A.NetClass == 'DIFF85'")
+  (constraint disallow track))
+
+# RF50: CPWG 0.325 mm, gap 0.3 mm to the GND pour = 50.1 ohm (as plain microstrip 52.0 ohm)
+(rule "rf50_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'RF50'")
+  (constraint track_width (min 0.305mm) (opt 0.325mm) (max 0.345mm)))
+(rule "rf50_no_vias"
+  (condition "A.NetClass == 'RF50'")
+  (constraint via_count (max 0)))
+(rule "rf50_keep_signals_away"
+  (condition "A.NetClass == 'RF50' && B.NetClass != 'RF50' && B.NetName != 'GND'")
+  (constraint clearance (min 0.5mm)))
+
+# DIFF90: 0.245 / 0.15 mm on F.Cu/B.Cu = 90.2 ohm differential, 5.68 ps/mm
+(rule "diff90_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'DIFF90'")
+  (constraint track_width (min 0.23mm) (opt 0.245mm) (max 0.26mm))
+  (constraint diff_pair_gap (min 0.135mm) (opt 0.15mm) (max 0.165mm)))
+(rule "diff90_skew"
+  (condition "A.NetClass == 'DIFF90'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+(rule "diff90_uncoupled"
+  (condition "A.NetClass == 'DIFF90'")
+  (constraint diff_pair_uncoupled (max 3mm)))
+(rule "diff90_via_budget"
+  (condition "A.NetClass == 'DIFF90'")
+  (constraint via_count (max 2)))
+(rule "diff90_spacing"
+  (condition "A.NetClass == 'DIFF90' && !AB.isCoupledDiffPair() && B.NetName != 'GND'")
+  (constraint clearance (min 0.3mm)))
+
+(rule "diff85_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'DIFF85'")
+  (constraint track_width (min 0.27mm) (opt 0.285mm) (max 0.3mm))
+  (constraint diff_pair_gap (min 0.135mm) (opt 0.15mm) (max 0.165mm)))
+(rule "diff85_skew"
+  (condition "A.NetClass == 'DIFF85'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+(rule "diff85_uncoupled"
+  (condition "A.NetClass == 'DIFF85'")
+  (constraint diff_pair_uncoupled (max 3mm)))
+(rule "diff85_via_budget"
+  (condition "A.NetClass == 'DIFF85'")
+  (constraint via_count (max 2)))
+(rule "diff85_spacing"
+  (condition "A.NetClass == 'DIFF85' && !AB.isCoupledDiffPair() && B.NetName != 'GND'")
+  (constraint clearance (min 0.3mm)))
+
+# Escape from fine-pitch / BGA packages: the pair may neck down inside the IC courtyard only (keep it < 1-2 mm)
+
+# --- board rules (eth_switch8)
+# owner's fab limits: no track below 0.2 mm anywhere (the template's 0.127 mm fan-out rule is removed)
+(rule "track_min_owner"
+  (condition "A.Type == 'Track'")
+  (constraint track_width (min 0.2mm)))
+(rule "power_neckdown_at_fine_pads"
+  (condition "A.NetClass == 'Power' && A.intersectsCourtyard('U*')")
+  (constraint track_width (min 0.2mm)))
+# DIFF100 = MDI pairs: 0.25 / 0.25 mm on F.Cu over the In1 GND plane = 100.0 ohm differential, 5.7 ps/mm (decisions 16);
+# owner: intra-pair mismatch <= 0.15 mm
+(rule "diff100_geometry"
+  (layer outer)
+  (condition "A.NetClass == 'DIFF100'")
+  (constraint track_width (min 0.23mm) (opt 0.25mm) (max 0.27mm))
+  (constraint diff_pair_gap (min 0.23mm) (opt 0.25mm) (max 0.27mm)))
+(rule "diff100_skew"
+  (condition "A.NetClass == 'DIFF100'")
+  (constraint skew (max 0.15mm) (within_diff_pairs)))
+# the jack breakout (decisions 25): TD- meanders and RD- leaves its partner for pin 6 (2.54 mm apart on the jack)
+(rule "diff100_uncoupled"
+  (condition "A.NetClass == 'DIFF100'")
+  (constraint diff_pair_uncoupled (max 10mm)))
+# the breakout itself (rule area MDI_BREAKOUT of route.py, from the RClamp front pads to the jack pins): the lines
+# leave each other for pins 2.54 mm apart; KiCad pairs the parallel pieces there and would call them a wide gap
+(rule "diff100_breakout_gap"
+  (condition "A.NetClass == 'DIFF100' && A.intersectsArea('MDI_BREAKOUT')")
+  (constraint diff_pair_gap (min 0.23mm) (max 4mm)))
+(rule "diff100_no_vias"
+  (condition "A.NetClass == 'DIFF100'")
+  (constraint via_count (max 0)))
+(rule "diff100_spacing"
+  (condition "A.NetClass == 'DIFF100' && !AB.isCoupledDiffPair() && B.NetName != 'GND'")
+  (constraint clearance (min 0.5mm)))
+# at the KSZ8997 pins (0.5 mm pitch, 0.22 mm pad gap) the pair escapes between GND / supply pins: the fab minimum there
+(rule "diff100_spacing_at_chip"
+  (condition "A.NetClass == 'DIFF100' && !AB.isCoupledDiffPair() && (A.intersectsCourtyard('U1') || B.intersectsCourtyard('U1'))")
+  (constraint clearance (min 0.2mm)))
+# inside the jack courtyards the HR911105A pin pattern sets the spacing (1.27 mm staggered pitch): RD+ to pin 3 runs
+# between pins 2 and 4 (0.38 mm), the centre-tap lines between pins 4 / 6 (bottom side)
+(rule "diff100_spacing_in_jack"
+  (condition "A.NetClass == 'DIFF100' && !AB.isCoupledDiffPair() && B.NetName != 'GND' && A.intersectsCourtyard('J*') && B.intersectsCourtyard('J*')")
+  (constraint clearance (min 0.3mm)))
+# pours stay 0.8 mm (3.2 x the track width) from the pair tracks: the 100 ohm is edge-coupled microstrip over In1
+# without coplanar ground (decisions 16)
+(rule "pour_off_pairs"
+  (condition "A.Type == 'Zone' && B.Type == 'Track' && B.NetClass == 'DIFF100'")
+  (constraint clearance (min 0.8mm)))
+# Chassis isolation (decisions 14): 2.0 mm from chassis copper to every circuit net on every layer; inside the jack
+# courtyards the HR911105A pin pattern sets the spacing (pin 8 to pin 6: 1.04 mm, the jack's 1500 Vrms rating),
+# and the pads of the chassis RC parts (1206, 2 kV capacitor) keep their own 1.8 mm pad gap
+(rule "chassis_isolation"
+  (condition "A.NetClass == 'Chassis' && B.NetClass != 'Chassis'")
+  (constraint clearance (min 2.0mm)))
+(rule "chassis_in_jack"
+  (condition "A.NetClass == 'Chassis' && B.NetClass != 'Chassis' && B.intersectsCourtyard('J*') && A.intersectsCourtyard('J*')")
+  (constraint clearance (min 0.5mm)))
+(rule "chassis_rc_parts"
+  (condition "A.NetClass == 'Chassis' && B.NetClass != 'Chassis' && (B.memberOfFootprint('C71') || B.memberOfFootprint('C72') || B.memberOfFootprint('R51') || B.memberOfFootprint('R52'))")
+  (constraint clearance (min 0.5mm)))
+# GND pads joined solidly by a higher-priority pour (the KSZ8997 top-row GND pins by the inner pour GND_U1_inner, the buck
+# output capacitors by their stage's GND island, route.py): the board-wide GND_F joins them solid as well (its relief
+# would find one spoke between the neighbouring pins; no change in reflow balance: the pads are solid already).
+# The input TVS D2 (SMAJ15A) gets its GND solid too: low surge path inductance, and its spoke there would neck to 0.18 mm.
+# KiCad 10 note: a "min_resolved_spokes (min N)" constraint here silently invalidates the whole rule file
+(rule "gnd_pads_on_solid_pours"
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && ((A.memberOfFootprint('U1') && (A.Pad_Number == '66' || A.Pad_Number == '67' || A.Pad_Number == '78' || A.Pad_Number == '86' || A.Pad_Number == '100' || A.Pad_Number == '101')) || A.memberOfFootprint('C7') || A.memberOfFootprint('C14') || A.memberOfFootprint('D2'))")
+  (constraint zone_connection solid))
+# jack LED cathode pins 10 / 11: 0.6 mm to the In2 LED strip. With 0.3 mm the copper left between their antipad and
+# the thermal-relief gap of the +3V3 pin 2.54 mm away was 0.24 mm, below the zone's minimum width: the fill dropped it
+# and left a 0.03 mm laminate slit (DFM); 0.6 mm merges the two voids (the relief spokes stay)
+(rule "jack_led_cathodes_in2"
+  (layer In2.Cu)
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('J*') && (A.Pad_Number == '10' || A.Pad_Number == '11') && B.Type == 'Zone'")
+  (constraint clearance (min 0.6mm)))

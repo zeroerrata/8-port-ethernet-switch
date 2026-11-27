@@ -1,0 +1,2844 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1bcd1cdc-4a0a-4148-b871-a5c74e8118ee")
+	(paper "A3")
+	(title_block
+		(title "8-port 10/100 Ethernet switch (KSZ8997)")
+		(date "${RELEASE_DATE}")
+		(rev "${REVISION}")
+		(comment 1 "${RELEASE_TAG} ${GIT_HASH}")
+		(comment 2 "KSZ8997 unmanaged switch, 8 x HR911105A, 12 V in, TPS54202 3.3 V / 2.15 V")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:Fiducial"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FID"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fiducial"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fiducial Marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fiducial marker"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Fiducial*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fiducial_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(sheet
+		(at 40.64 50.8)
+		(size 50.8 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3990cb30-2fa9-4b1a-848c-8d16572c39d4")
+		(property "Sheetname" "Power"
+			(at 40.64 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 40.64 92.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 50.8)
+		(size 50.8 182.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fd225c58-b0d9-4696-b69b-0c26c2c80b92")
+		(property "Sheetname" "Switch"
+			(at 127 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "switch.kicad_sch"
+			(at 127 234.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MDI1_TX_P" passive
+			(at 177.8 55.88 0)
+			(uuid "bdce7480-a041-4faf-a881-7c176e790a6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI1_TX_N" passive
+			(at 177.8 58.42 0)
+			(uuid "a708dd49-0880-4f0a-9653-5e656b61818e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI1_RX_P" passive
+			(at 177.8 60.96 0)
+			(uuid "9dbf62c6-baf7-4493-81ba-3aae5bf81cc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI1_RX_N" passive
+			(at 177.8 63.5 0)
+			(uuid "ac5022bf-274f-42c9-8c00-6d2b4b651339")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED1_LINK" passive
+			(at 177.8 66.04 0)
+			(uuid "978d3811-5daf-42de-86ba-d321c2726dac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED1_SPD" passive
+			(at 177.8 68.58 0)
+			(uuid "24140ae9-cc46-4cdf-aa02-339deb57f5b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI2_TX_P" passive
+			(at 177.8 73.66 0)
+			(uuid "48c5725a-de5e-46d5-969a-eddbae68e8f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI2_TX_N" passive
+			(at 177.8 76.2 0)
+			(uuid "96f7f7bc-52ab-4aae-804b-18e61edbbd20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI2_RX_P" passive
+			(at 177.8 78.74 0)
+			(uuid "5289e5a6-84f1-4cfd-af93-8b97a6b45ab9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI2_RX_N" passive
+			(at 177.8 81.28 0)
+			(uuid "444687f8-afc3-4af2-a76d-0cb9a07c509c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED2_LINK" passive
+			(at 177.8 83.82 0)
+			(uuid "6fc2e794-0f1b-4bde-88e6-3148c6678aaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED2_SPD" passive
+			(at 177.8 86.36 0)
+			(uuid "c86c3104-c41b-441a-b70b-3414bc76df90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI3_TX_P" passive
+			(at 177.8 91.44 0)
+			(uuid "66da1a44-dfe6-4f41-8905-3ef6654d8420")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI3_TX_N" passive
+			(at 177.8 93.98 0)
+			(uuid "d86894b4-a323-4768-b8a9-3d3ee28176cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI3_RX_P" passive
+			(at 177.8 96.52 0)
+			(uuid "0fda2076-8f2f-47ac-aa19-94518b4a288f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI3_RX_N" passive
+			(at 177.8 99.06 0)
+			(uuid "c771a320-97d0-4a67-8acf-23a7e8e0ec73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED3_LINK" passive
+			(at 177.8 101.6 0)
+			(uuid "7bb94b31-9a16-493f-9f0b-687e2bdfe90f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED3_SPD" passive
+			(at 177.8 104.14 0)
+			(uuid "96b6593b-261f-4bd1-bdab-88857ea20244")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI4_TX_P" passive
+			(at 177.8 109.22 0)
+			(uuid "fb7e59c5-2fe1-4ff2-9120-76a156af99a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI4_TX_N" passive
+			(at 177.8 111.76 0)
+			(uuid "024c2288-71e8-4a73-8f7d-33a00bf8d221")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI4_RX_P" passive
+			(at 177.8 114.3 0)
+			(uuid "683495a2-336a-4cac-bb04-6e126370c13d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI4_RX_N" passive
+			(at 177.8 116.84 0)
+			(uuid "83fbda86-d9de-4384-92a2-1ac1958b7d0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED4_LINK" passive
+			(at 177.8 119.38 0)
+			(uuid "27f543f5-d99d-4b4a-8ec0-131c3a9a640d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED4_SPD" passive
+			(at 177.8 121.92 0)
+			(uuid "954b8633-77f7-4425-9d33-93ca2f20bdf6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI5_TX_P" passive
+			(at 177.8 157.48 0)
+			(uuid "60fe3489-4160-4d5c-9ba2-e9c8ee4ebc45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI5_TX_N" passive
+			(at 177.8 160.02 0)
+			(uuid "0d0a84a6-e60c-4b0e-acf7-370e835d4589")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI5_RX_P" passive
+			(at 177.8 162.56 0)
+			(uuid "84e8cbf9-653f-48dd-aa01-4326285ec037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI5_RX_N" passive
+			(at 177.8 165.1 0)
+			(uuid "2e6956dc-d865-4e14-bb8a-45d4b5e2b387")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED5_LINK" passive
+			(at 177.8 167.64 0)
+			(uuid "d98d0440-3af0-49f0-ac39-dc58810a26c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED5_SPD" passive
+			(at 177.8 170.18 0)
+			(uuid "ffa4972d-ed8a-4a67-859b-809a46c80fde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI6_TX_P" passive
+			(at 177.8 175.26 0)
+			(uuid "6bd83eeb-ccaf-4ab7-9a0d-abe3b30b7933")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI6_TX_N" passive
+			(at 177.8 177.8 0)
+			(uuid "0c0fb117-354e-49c3-80f3-e0b4573da473")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI6_RX_P" passive
+			(at 177.8 180.34 0)
+			(uuid "2ba6ac86-f85f-4427-8ae2-41d19e46a56c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI6_RX_N" passive
+			(at 177.8 182.88 0)
+			(uuid "6a54868f-e2c1-4d6b-ac0e-7936977ee1ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED6_LINK" passive
+			(at 177.8 185.42 0)
+			(uuid "9336d52f-bc1a-40b4-9a55-7b242cc016bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED6_SPD" passive
+			(at 177.8 187.96 0)
+			(uuid "c33eb15a-c1ac-4140-baa8-29bc5204a51c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI7_TX_P" passive
+			(at 177.8 193.04 0)
+			(uuid "477c307e-1ad5-4140-9129-1bd1bc1ca228")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI7_TX_N" passive
+			(at 177.8 195.58 0)
+			(uuid "ca46eb22-7ffc-4299-8b61-b058663899b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI7_RX_P" passive
+			(at 177.8 198.12 0)
+			(uuid "6b2c4faa-9442-4981-972d-89ff2820bc83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI7_RX_N" passive
+			(at 177.8 200.66 0)
+			(uuid "50ad2a42-da4c-4a92-885c-cea5127746c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED7_LINK" passive
+			(at 177.8 203.2 0)
+			(uuid "f47ee374-3cfa-4af8-9643-1b347b0ddbc7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED7_SPD" passive
+			(at 177.8 205.74 0)
+			(uuid "cda9f39d-7b57-4ff7-8f67-1ce5b292edd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI8_TX_P" passive
+			(at 177.8 210.82 0)
+			(uuid "e51508eb-8a71-4745-8700-ce3886b8b67a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI8_TX_N" passive
+			(at 177.8 213.36 0)
+			(uuid "c8313cb4-a2f3-4692-97c8-35fb05c80fbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI8_RX_P" passive
+			(at 177.8 215.9 0)
+			(uuid "86654fd2-86a7-44ba-a519-2f9a5cf6544b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MDI8_RX_N" passive
+			(at 177.8 218.44 0)
+			(uuid "f902e5ba-7b52-49b7-9f73-f9936345c797")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED8_LINK" passive
+			(at 177.8 220.98 0)
+			(uuid "d8bed22a-3451-4e36-8b5c-bab4a65508b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED8_SPD" passive
+			(at 177.8 223.52 0)
+			(uuid "6cb2dbe8-2d8d-4cb3-849b-b24bf96a67d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 50.8)
+		(size 50.8 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cc6964f2-5a20-40a9-b0e6-b80972c5d5cc")
+		(property "Sheetname" "Ports 1-4"
+			(at 228.6 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ports_1_4.kicad_sch"
+			(at 228.6 127.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MDI1_TX_P" passive
+			(at 228.6 55.88 180)
+			(uuid "55aa6c74-2f27-4aca-90dd-2b22ba0c391b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI1_TX_N" passive
+			(at 228.6 58.42 180)
+			(uuid "a76027f3-85ae-452e-8073-3857c040a037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI1_RX_P" passive
+			(at 228.6 60.96 180)
+			(uuid "080ce05b-f59a-4b1b-a756-7ab5f2ba7ebc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI1_RX_N" passive
+			(at 228.6 63.5 180)
+			(uuid "1fe9725e-e37d-4739-a5f2-e6022ed3d52c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED1_LINK" passive
+			(at 228.6 66.04 180)
+			(uuid "4dba7b1f-c09f-4fec-a33e-7ad5f90d6fb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED1_SPD" passive
+			(at 228.6 68.58 180)
+			(uuid "02d0e0bf-1b91-4cb1-8b8c-5e1dd4c9006a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI2_TX_P" passive
+			(at 228.6 73.66 180)
+			(uuid "95de29ce-1fb1-483f-99ed-dafaac89cf66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI2_TX_N" passive
+			(at 228.6 76.2 180)
+			(uuid "c5853cdb-4552-4637-9aad-ef544963deee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI2_RX_P" passive
+			(at 228.6 78.74 180)
+			(uuid "928b92d7-2d7e-41a4-83c0-bccea475c03c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI2_RX_N" passive
+			(at 228.6 81.28 180)
+			(uuid "07be481e-395f-48f5-acc2-988b90f8dccf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED2_LINK" passive
+			(at 228.6 83.82 180)
+			(uuid "4ba18ac0-66fd-48c8-a46b-aafc7597915e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED2_SPD" passive
+			(at 228.6 86.36 180)
+			(uuid "fe66f73a-3c4e-4063-a564-86d8f0afa091")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI3_TX_P" passive
+			(at 228.6 91.44 180)
+			(uuid "e9adc1aa-2617-404b-a096-45ddf53527bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI3_TX_N" passive
+			(at 228.6 93.98 180)
+			(uuid "99acec01-0fb9-485d-a099-d0adbc6e4801")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI3_RX_P" passive
+			(at 228.6 96.52 180)
+			(uuid "df1f3890-98c8-4783-b5e8-39aa79bc2fd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI3_RX_N" passive
+			(at 228.6 99.06 180)
+			(uuid "850a3bff-d6a1-4591-80df-cfc477b72656")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED3_LINK" passive
+			(at 228.6 101.6 180)
+			(uuid "f5692466-7736-48cb-8e01-83a6fe0adc3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED3_SPD" passive
+			(at 228.6 104.14 180)
+			(uuid "e18064f5-1e1e-44a6-931a-d1b31b3febc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI4_TX_P" passive
+			(at 228.6 109.22 180)
+			(uuid "23ea2dd2-f64d-4282-b615-58cd8c2500a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI4_TX_N" passive
+			(at 228.6 111.76 180)
+			(uuid "b67301bd-152d-4771-bb61-7ba050cab083")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI4_RX_P" passive
+			(at 228.6 114.3 180)
+			(uuid "4b1d84b3-cc7f-4fa7-a179-3832ba0500bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI4_RX_N" passive
+			(at 228.6 116.84 180)
+			(uuid "e2da487e-9769-4dc9-a200-9427e3fbf25a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED4_LINK" passive
+			(at 228.6 119.38 180)
+			(uuid "2883f511-77f6-4582-ae04-bcc18e4e17c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED4_SPD" passive
+			(at 228.6 121.92 180)
+			(uuid "bc0932a2-ecbd-47d6-bc5e-7c0c93f65625")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 152.4)
+		(size 50.8 76.2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b3c5f51-eb11-47b2-956e-e9c4ad1143ef")
+		(property "Sheetname" "Ports 5-8"
+			(at 228.6 151.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ports_5_8.kicad_sch"
+			(at 228.6 229.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MDI5_TX_P" passive
+			(at 228.6 157.48 180)
+			(uuid "f2f9a974-aaf0-41ee-b6ff-a93b27311d45")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI5_TX_N" passive
+			(at 228.6 160.02 180)
+			(uuid "da08c2dd-43a9-4e5d-9fa7-7f7110c7ab58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI5_RX_P" passive
+			(at 228.6 162.56 180)
+			(uuid "7f4c0a30-5e6b-4cf2-b379-d7901fa5589e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI5_RX_N" passive
+			(at 228.6 165.1 180)
+			(uuid "b6c70432-f116-4975-8fc2-d4f673f9446a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED5_LINK" passive
+			(at 228.6 167.64 180)
+			(uuid "2cad4c81-7cb8-4e7a-b686-d24c301d1d9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED5_SPD" passive
+			(at 228.6 170.18 180)
+			(uuid "3f7b1153-8ab8-4b62-9147-d9b694bf5f34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI6_TX_P" passive
+			(at 228.6 175.26 180)
+			(uuid "4f20926d-3e39-4482-b6ce-bb47748257ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI6_TX_N" passive
+			(at 228.6 177.8 180)
+			(uuid "a4a83d19-5863-4bdd-88b3-ea669de0dcb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI6_RX_P" passive
+			(at 228.6 180.34 180)
+			(uuid "29c66192-276a-455c-a392-75e1e2f0a777")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI6_RX_N" passive
+			(at 228.6 182.88 180)
+			(uuid "77db765f-797f-40ad-a31c-3315ae3a1c7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED6_LINK" passive
+			(at 228.6 185.42 180)
+			(uuid "e6693977-b62c-4a41-aabc-9c24b31eab3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED6_SPD" passive
+			(at 228.6 187.96 180)
+			(uuid "7a25dd9b-738d-4db0-a494-77db01925d1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI7_TX_P" passive
+			(at 228.6 193.04 180)
+			(uuid "6a7a534f-a929-4b6f-abf8-a0b054b8861c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI7_TX_N" passive
+			(at 228.6 195.58 180)
+			(uuid "2404218b-45a8-471d-a8c1-319fc75f679d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI7_RX_P" passive
+			(at 228.6 198.12 180)
+			(uuid "148488f4-7b75-4b44-a199-a332f072366d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI7_RX_N" passive
+			(at 228.6 200.66 180)
+			(uuid "74e69caf-846b-4d71-8466-397f7c528188")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED7_LINK" passive
+			(at 228.6 203.2 180)
+			(uuid "ca1be726-63cf-484f-a448-66979f3558b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED7_SPD" passive
+			(at 228.6 205.74 180)
+			(uuid "34caaa9a-4f8c-42f8-88ed-264938c9db98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI8_TX_P" passive
+			(at 228.6 210.82 180)
+			(uuid "a54a11ff-f6fe-496f-bbb0-9311f2e94b2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI8_TX_N" passive
+			(at 228.6 213.36 180)
+			(uuid "e168c5e7-8990-40f7-9c6f-d2fc15f866f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI8_RX_P" passive
+			(at 228.6 215.9 180)
+			(uuid "ca4f816d-05a3-419f-9122-bed3d030372f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MDI8_RX_N" passive
+			(at 228.6 218.44 180)
+			(uuid "e35a931a-23c5-4a3e-b342-41638cf74bda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED8_LINK" passive
+			(at 228.6 220.98 180)
+			(uuid "f630f224-58b1-4d4a-8f54-fdea6ad0bdce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED8_SPD" passive
+			(at 228.6 223.52 180)
+			(uuid "a6a77737-2e2c-46bb-8718-bd8ac82e9329")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(page "5")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 55.88) (xy 228.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eeea63c-625e-4256-aa81-b543a4cfb5e4")
+	)
+	(wire
+		(pts
+			(xy 177.8 58.42) (xy 228.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02eef8d6-39bc-4764-82ca-ee470325a536")
+	)
+	(wire
+		(pts
+			(xy 177.8 60.96) (xy 228.6 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a65da264-e2fc-4e51-97e2-e6f39d5ea5c5")
+	)
+	(wire
+		(pts
+			(xy 177.8 63.5) (xy 228.6 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76dd4642-a9d4-4072-b4c3-5f4874c8d065")
+	)
+	(wire
+		(pts
+			(xy 177.8 66.04) (xy 228.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b365d9-e103-41cf-a3d1-71125a7ce137")
+	)
+	(wire
+		(pts
+			(xy 177.8 68.58) (xy 228.6 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f12f7cf9-b64c-43d4-9cd2-80cc7b418b76")
+	)
+	(wire
+		(pts
+			(xy 177.8 73.66) (xy 228.6 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8f38a6d-24df-4751-bec1-ba9cc4394faa")
+	)
+	(wire
+		(pts
+			(xy 177.8 76.2) (xy 228.6 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "146712cb-dd60-4684-9cba-805aab3b4a6a")
+	)
+	(wire
+		(pts
+			(xy 177.8 78.74) (xy 228.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85cca5c1-a251-442d-980f-839b6b3f0554")
+	)
+	(wire
+		(pts
+			(xy 177.8 81.28) (xy 228.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c6856a0-a321-4850-9462-0e492fa271e7")
+	)
+	(wire
+		(pts
+			(xy 177.8 83.82) (xy 228.6 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e25505-ff14-4041-af82-52ad6513f37e")
+	)
+	(wire
+		(pts
+			(xy 177.8 86.36) (xy 228.6 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f89a48e-5aee-4e50-8ad5-025aace7c033")
+	)
+	(wire
+		(pts
+			(xy 177.8 91.44) (xy 228.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0203bfaf-278c-43c1-adcb-147ac09209b2")
+	)
+	(wire
+		(pts
+			(xy 177.8 93.98) (xy 228.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d9824b-2340-413d-9941-402bc9c53ae3")
+	)
+	(wire
+		(pts
+			(xy 177.8 96.52) (xy 228.6 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9659c0e9-4fc5-46e3-84f5-b4ce43042dd7")
+	)
+	(wire
+		(pts
+			(xy 177.8 99.06) (xy 228.6 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e235fe2-0570-4fe0-84b2-e5b5f362de20")
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 228.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cabc2009-9d20-490e-94e9-5dc0795a6526")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 228.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88ddcc74-3d56-4b04-a795-e7dcfd8edf1a")
+	)
+	(wire
+		(pts
+			(xy 177.8 109.22) (xy 228.6 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "270bf68f-3bec-49a0-9089-d48b130cbedb")
+	)
+	(wire
+		(pts
+			(xy 177.8 111.76) (xy 228.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa80555-6430-4c65-b3a5-29ceddff1721")
+	)
+	(wire
+		(pts
+			(xy 177.8 114.3) (xy 228.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba27246d-bf23-4006-bb2e-f94bf9d9cb82")
+	)
+	(wire
+		(pts
+			(xy 177.8 116.84) (xy 228.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51bce84e-838d-4121-836f-282101f11d5f")
+	)
+	(wire
+		(pts
+			(xy 177.8 119.38) (xy 228.6 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f551271c-19da-406a-be06-ea8d7f160853")
+	)
+	(wire
+		(pts
+			(xy 177.8 121.92) (xy 228.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8b3e8c0-f71e-431a-a51e-ed10009be539")
+	)
+	(wire
+		(pts
+			(xy 177.8 157.48) (xy 228.6 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50965715-1e4e-45d3-a28f-5d4437c4f769")
+	)
+	(wire
+		(pts
+			(xy 177.8 160.02) (xy 228.6 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "234d5d24-bd9e-4fbd-8dbf-79b50ebc00b9")
+	)
+	(wire
+		(pts
+			(xy 177.8 162.56) (xy 228.6 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d79ef35-7355-40b4-b694-9bbef96a4c1b")
+	)
+	(wire
+		(pts
+			(xy 177.8 165.1) (xy 228.6 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b62c8f2-722c-4481-8bb4-f75e36fab29d")
+	)
+	(wire
+		(pts
+			(xy 177.8 167.64) (xy 228.6 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "914fa27b-94ab-4bcc-87da-02afe43c5efd")
+	)
+	(wire
+		(pts
+			(xy 177.8 170.18) (xy 228.6 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0d43bb5-237c-4853-abce-49a789dd138e")
+	)
+	(wire
+		(pts
+			(xy 177.8 175.26) (xy 228.6 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7ef333-709b-4433-9837-1ff996f45da6")
+	)
+	(wire
+		(pts
+			(xy 177.8 177.8) (xy 228.6 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81c3d4ca-3ed8-4699-a6fe-705d7a52c247")
+	)
+	(wire
+		(pts
+			(xy 177.8 180.34) (xy 228.6 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf59a540-4314-4369-aef3-269110eed50a")
+	)
+	(wire
+		(pts
+			(xy 177.8 182.88) (xy 228.6 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "620f3a47-906c-498d-ab7b-861e8f92832c")
+	)
+	(wire
+		(pts
+			(xy 177.8 185.42) (xy 228.6 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deb6ac45-0e7b-4d29-8ffe-41f248410361")
+	)
+	(wire
+		(pts
+			(xy 177.8 187.96) (xy 228.6 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8afeba85-e99c-4093-b156-1b3fbebbe959")
+	)
+	(wire
+		(pts
+			(xy 177.8 193.04) (xy 228.6 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "500a0b59-0e79-4778-8cd6-e59351d1867d")
+	)
+	(wire
+		(pts
+			(xy 177.8 195.58) (xy 228.6 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d0522a-78b4-47ce-b940-7e2872a9f6cf")
+	)
+	(wire
+		(pts
+			(xy 177.8 198.12) (xy 228.6 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56a246ba-1898-4f59-8007-2730a9b3a213")
+	)
+	(wire
+		(pts
+			(xy 177.8 200.66) (xy 228.6 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aae37862-30a2-4e8c-bb0e-db8161a80c55")
+	)
+	(wire
+		(pts
+			(xy 177.8 203.2) (xy 228.6 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "286d8173-eaf1-4044-9a5f-71929593c4ce")
+	)
+	(wire
+		(pts
+			(xy 177.8 205.74) (xy 228.6 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "862788a1-b3bf-42ad-927f-75476b70e9e4")
+	)
+	(wire
+		(pts
+			(xy 177.8 210.82) (xy 228.6 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6487fa39-6786-4b91-ba29-1361ca79ac14")
+	)
+	(wire
+		(pts
+			(xy 177.8 213.36) (xy 228.6 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e975e8f6-fb0d-4224-8650-76775879d0a9")
+	)
+	(wire
+		(pts
+			(xy 177.8 215.9) (xy 228.6 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d43ff747-72b5-430f-b869-c73fb1c3d598")
+	)
+	(wire
+		(pts
+			(xy 177.8 218.44) (xy 228.6 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1037dd0-0703-4e84-a25c-f78a12e3e27a")
+	)
+	(wire
+		(pts
+			(xy 177.8 220.98) (xy 228.6 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b86a136-b86a-47a9-8812-12efba977ce7")
+	)
+	(wire
+		(pts
+			(xy 177.8 223.52) (xy 228.6 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d4a46a6-8d10-46b3-9c70-048aef418935")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 40.64 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "598221b3-5fc6-4e06-9f85-0e8ab5ad43b9")
+		(property "Reference" "H1"
+			(at 38.1 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 38.1 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 40.64 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 53.34 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22c39dec-4508-4189-ad91-d834481cde62")
+		(property "Reference" "H2"
+			(at 50.8 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 50.8 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 53.34 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 53.34 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 53.34 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 53.34 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 66.04 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d48a4722-ea7c-425a-b229-34dd02f6a3e4")
+		(property "Reference" "H3"
+			(at 63.5 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 63.5 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 66.04 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 78.74 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18cebc3e-7f85-4a1c-9d8e-eea3d1615988")
+		(property "Reference" "H4"
+			(at 76.2 223.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 76.2 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 78.74 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 78.74 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 78.74 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 78.74 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 40.64 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2df90a58-eb89-41eb-9484-a64d3d19adc7")
+		(property "Reference" "FID1"
+			(at 38.1 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 38.1 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 50.8 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbfe61f6-5e9e-40b6-8f06-9334a67b0227")
+		(property "Reference" "FID2"
+			(at 48.26 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 48.26 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 50.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 50.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 50.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 50.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 60.96 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcfda997-f463-418f-8412-4e5c8fd08a0d")
+		(property "Reference" "FID3"
+			(at 58.42 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 58.42 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 60.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 60.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 60.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 60.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 71.12 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2670de2d-3921-4abb-9294-80e350ad3df7")
+		(property "Reference" "FID4"
+			(at 68.58 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 68.58 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 81.28 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f12fd4e-60c6-41b3-b5ec-92e8b7e5b313")
+		(property "Reference" "FID5"
+			(at 78.74 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 78.74 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 81.28 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 81.28 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 81.28 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 81.28 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:Fiducial")
+		(at 91.44 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad3d7f8a-d6d7-474c-bc49-5c9c76604248")
+		(property "Reference" "FID6"
+			(at 88.9 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 88.9 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
+			(at 91.44 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 91.44 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "-"
+			(at 91.44 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "-"
+			(at 91.44 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+
+		(instances
+			(project "eth_switch8"
+				(path "/1bcd1cdc-4a0a-4148-b871-a5c74e8118ee"
+					(reference "FID6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "H1-H4: M3 mounting holes (NPTH). FID1-FID3 top, FID4-FID6 bottom (JLCPCB PCBA, both sides)."
+		(exclude_from_sim no)
+		(at 40.64 266.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b40a7c3-ba1e-4198-9f89-b3620979a8bd")
+	)
+	(text "8-port unmanaged 10/100 switch: KSZ8997 (8 PHYs, straps only),\n8 x HR911105A (magnetics, Bob-Smith, LEDs), RClamp0524P ESD per port.\n12 V DC in -> TPS54202 3.3 V (VDD-IO, LEDs) and 2.15 V (core;\nFB1 analog, FB2 PLL after FB1). Board 152 x 90 mm, 4 layers JLC04161H-7628\n(L1 pairs / L2 GND / L3 GND + power / L4), 100 ohm MDI pairs."
+		(exclude_from_sim no)
+		(at 40.64 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a07b122b-7cb2-4a4e-88cb-ad8320e4e439")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
