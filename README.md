@@ -16,6 +16,9 @@
   <img alt="4 layers" src="https://img.shields.io/badge/layers-4-555">
 </p>
 
+> [!WARNING]
+> Known issue in revision 1: the ground of the 12 V jack J9 is on pin 2, the switched contact, which opens when a plug is inserted. The board does not power up from the jack. Fix on a built board: bridge pins 2 and 3 of J9. Revision 2 will correct this. Please do not order revision 1 unchanged.
+
 <p align="center">
   <a href="images/renders/hero_iso.png"><img src="images/renders/hero_iso_1200.webp" alt="8-port 10/100 Ethernet switch: 3D render of the board, isometric view" width="820"></a>
 </p>
