@@ -56,13 +56,13 @@ The eight RJ45 jacks with integrated magnetics and two LEDs each sit along the f
 
 ## Performance (simulated)
 
-Predictions from the design data: a steady-state thermal model at 25 C ambient, a DC voltage-drop model of the supply copper, eye-diagram estimates of the MDI pairs, the switching loops of the bucks and a conducted-emission estimate. Not measured.
+Predictions from the design data: a steady-state thermal model at 40 C ambient, a DC voltage-drop model of the supply copper, eye-diagram estimates of the MDI pairs, the switching loops of the bucks and a conducted-emission estimate. Not measured.
 
 | Quantity | Prediction |
 |---|---|
 | Total dissipation, worst board temperature | 2.5 W, about 59 C (66 C at the worst corner of the input ranges) |
 | Switch IC junction temperature | 94 C (117 C at the worst corner; the package's thermal resistance is an estimate) |
-| 100BASE-TX eye margin to the mask (16 pairs) | 41 % to 49 % |
+| 100BASE-TX eye margin to the mask (16 pairs) | 42 % to 49 % |
 | Worst supply drop in the copper | 73 mV at a transmit centre tap, all ports at full load |
 | Buck hot loops, margin to CISPR 32 class B (estimate) | 0.73 nH, 19 dB |
 | Conducted emission at the 12 V input, margin to class B (indication) | 35 dB at 500 kHz |
@@ -84,7 +84,7 @@ Full resolution: [isometric view](images/renders/hero_iso.png), [top side](image
 | [`docs/`](docs) | [schematic.pdf](docs/schematic.pdf), [board_layers.pdf](docs/board_layers.pdf) |
 | [`fabrication/`](fabrication) | Gerber and drill files (zip), bill of materials, pick-and-place |
 | [`images/`](images) | renders and copper layer pictures |
-| [`analysis/`](analysis) | simulation and analysis results: bringup, coupled, dfm, dft, emc, esd, eye, hotloop, hotplug, hv, pdn, pdn_step, polarity, retpath, spice, thermal |
+| [`analysis/`](analysis) | simulation and analysis results: bringup, coupled, dfm, dft, emc, esd, hotloop, hotplug, hv, pdn, pdn_step, polarity, retpath, spice, thermal |
 
 ## Verification
 
@@ -114,7 +114,7 @@ Found by the design review of this release; boards built from these files carry 
 
 - The KSZ8997 is an older part with limited stock: LCSC had none on 2026-11-27; DigiKey and TME together listed 589 pieces on 2026-12-26. Buy it first and supply it to the assembler.
 - Its data sheet dates from 2007: check the pinout and the strap defaults against it before the first order.
-- The switch IC runs warm: 94 C predicted at 25 C ambient with an estimated thermal resistance; in a closed enclosure give it airflow or measure it on the first board.
+- The switch IC runs warm: 94 C predicted at 40 C ambient with an estimated thermal resistance; in a closed enclosure give it airflow or measure it on the first board.
 - Each receive centre tap is AC-terminated with 100 nF to ground; a 0-ohm position (not fitted) ties it to the transmit centre tap if the bench shows that the jack needs it.
 - The jack LED leads have no ESD array: they are moulded inside the jack, away from the plug and the cable.
 - Two capacitors sit 0.7 mm from the board edge: order assembly with process rails or as a panel. A 0.10 mm stencil is recommended for the ESD arrays' small pads.
