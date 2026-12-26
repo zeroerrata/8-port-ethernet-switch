@@ -10,14 +10,11 @@
 <p align="center"><b>A standalone, unmanaged eight-port Fast Ethernet switch on the Microchip KSZ8997: RJ45 jacks with magnetics, 12 V input, 4 layers.</b></p>
 
 <p align="center">
-  <img alt="rev 1" src="https://img.shields.io/badge/release-rev%201-1f6feb">
+  <img alt="rev 2" src="https://img.shields.io/badge/release-rev%202-1f6feb">
   <img alt="KiCad 10" src="https://img.shields.io/badge/KiCad-10-314cb6">
   <img alt="CERN-OHL-P-2.0" src="https://img.shields.io/badge/licence-CERN--OHL--P--2.0-2ea44f">
   <img alt="4 layers" src="https://img.shields.io/badge/layers-4-555">
 </p>
-
-> [!WARNING]
-> Known issue in revision 1: the ground of the 12 V jack J9 is on pin 2, the switched contact, which opens when a plug is inserted. The board does not power up from the jack. Fix on a built board: bridge pins 2 and 3 of J9. Revision 2 will correct this. Please do not order revision 1 unchanged.
 
 <p align="center">
   <a href="images/renders/hero_iso.png"><img src="images/renders/hero_iso_1200.webp" alt="8-port 10/100 Ethernet switch: 3D render of the board, isometric view" width="820"></a>
@@ -50,7 +47,7 @@ The eight RJ45 jacks with integrated magnetics and two LEDs each sit along the f
 | Board | 162.0 x 90.0 mm, 4 copper layers, 1.6 mm |
 | Finish | ENIG |
 | Parts | 154 |
-| Release | rev 1, 2026-11-27 |
+| Release | rev 2, 2026-12-26 |
 | Switch | Microchip KSZ8997, 128-pin PQFP, unmanaged |
 | Ports | 8 x 10BASE-T / 100BASE-TX, auto-negotiation, auto MDI / MDI-X |
 | Power | 12 V DC (9-15 V), barrel jack 5.5 / 2.0 mm centre positive, about 3 W |
@@ -65,8 +62,8 @@ Predictions from the design data: a steady-state thermal model at 25 C ambient, 
 |---|---|
 | Total dissipation, worst board temperature | 2.5 W, about 59 C (66 C at the worst corner of the input ranges) |
 | Switch IC junction temperature | 94 C (117 C at the worst corner; the package's thermal resistance is an estimate) |
-| 100BASE-TX eye margin to the mask (16 pairs) | 43 % to 49 % |
-| Worst supply drop in the copper | 74 mV at a transmit centre tap, all ports at full load |
+| 100BASE-TX eye margin to the mask (16 pairs) | 41 % to 49 % |
+| Worst supply drop in the copper | 73 mV at a transmit centre tap, all ports at full load |
 | Buck hot loops, margin to CISPR 32 class B (estimate) | 0.73 nH, 19 dB |
 | Conducted emission at the 12 V input, margin to class B (indication) | 35 dB at 500 kHz |
 
@@ -91,6 +88,8 @@ Full resolution: [isometric view](images/renders/hero_iso.png), [top side](image
 
 ## Verification
 
+- electrical rules check: 0 violations
+- design rules check: 0 violations, 0 unconnected, 0 schematic-to-board differences
 - Circuit simulations of the input protection and filter and of the core-rail setpoint, with part tolerances: see analysis/spice
 - Thermal map, DC voltage drop, eye diagrams of the 16 MDI pairs, crosstalk, ESD current paths, return paths: see analysis/
 - Differential impedance of the MDI pairs by two independent models (closed form and 2D field solver) on this stackup
@@ -102,11 +101,18 @@ Full resolution: [isometric view](images/renders/hero_iso.png), [top side](image
 2. For assembly, use `fabrication/bom_jlcpcb.csv` and `fabrication/cpl_jlcpcb.csv` (JLCPCB format) or the KiCad-format `bom.csv` / `pos.csv`.
 3. Check part stock and the footprints against the current data sheets before you order.
 
+## Changes from rev 1
+
+- 12 V jack J9: the ground is now on pin 3, the sleeve contact. In revision 1 it was only on pin 2, the switched contact, which opens when a plug is inserted, so the board did not power up from the jack.
+- 25 MHz crystal: the load capacitors C40 and C41 are now 18 pF instead of 30 pF. The crystal is a 12 pF part; with 30 pF the clock ran an estimated 45 ppm low.
+- Tracks, vias and all other parts are those of revision 1.
+- A revision 1 board is repaired with a wire from J9 pin 3 to J9 pin 2; replacing C40 and C41 with 18 pF C0G 0402 corrects the clock.
+
 ## Known issues
 
 Found by the design review of this release; boards built from these files carry them:
 
-- The KSZ8997 is an older part with limited stock: at release (2026-11-27) LCSC had none and DigiKey quoted 16 weeks. Buy it first and supply it to the assembler.
+- The KSZ8997 is an older part with limited stock: LCSC had none on 2026-11-27; DigiKey and TME together listed 589 pieces on 2026-12-26. Buy it first and supply it to the assembler.
 - Its data sheet dates from 2007: check the pinout and the strap defaults against it before the first order.
 - The switch IC runs warm: 94 C predicted at 25 C ambient with an estimated thermal resistance; in a closed enclosure give it airflow or measure it on the first board.
 - Each receive centre tap is AC-terminated with 100 nF to ground; a 0-ohm position (not fitted) ties it to the transmit centre tap if the bench shows that the jack needs it.

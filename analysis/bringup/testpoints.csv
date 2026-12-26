@@ -1,8 +1,8 @@
 net,class,target,kind,side,x_mm,y_mm,size_mm
 +12V_IN,power / ground,TP1.1,test point,F,123.6,4.0,1.0
 +2V15,power / ground,TP3.1,test point,F,93.0,13.0,1.0
-+2V15_A,power / ground,J7.5,through-hole pad,F,129.14,72.73,1.5
-+2V15_PLL,power / ground,FB2.2,component pad,F,65.0,34.237,0.425
++2V15_A,power / ground,J4.4,through-hole pad,F,70.86,70.19,1.5
++2V15_PLL,power / ground,C17.1,component pad,F,63.4,34.25,0.425
 +3V3,power / ground,TP2.1,test point,F,91.0,20.5,1.0
 /Power/VIN_FUSED,power / ground,D1.2,component pad,F,127.0,10.0,0.95
 /Power/VIN_JACK,power / ground,J9.4,through-hole pad,F,140.3,13.8,1.5
@@ -69,7 +69,7 @@ Net-(U3-BOOT),critical,U3.6,component pad,F,116.138,8.05,0.6
 /Ports 5-8/P8_CTRX,signal,J8.5,through-hole pad,F,148.14,72.73,1.5
 /Power/SW_U2,signal,U2.2,component pad,F,113.862,22.0,0.6
 /Power/SW_U3,signal,U3.2,component pad,F,113.862,9.0,0.6
-CHASSIS,signal,J7.SH,through-hole pad,F,120.755,76.04,2.5
+CHASSIS,signal,J4.SH,through-hole pad,F,63.755,76.04,2.5
 Net-(D3-A),signal,D3.2,component pad,F,96.213,16.3,0.425
 Net-(U1A-ISET),signal,U1.19,component pad,F,80.75,46.084,0.28
 Net-(U1B-EN1P),signal,U1.60,component pad,F,92.084,33.75,0.28

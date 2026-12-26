@@ -3,7 +3,7 @@
 	(generator "zeroerrata")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "BOOMELE DC-005 2.0 barrel jack, 5.5 / 2.0 mm, through-hole slots (LCSC C16214 land pattern): 4 = centre pin, 2 = sleeve, 3 = switch; silkscreen kept 0.65 mm behind the jack face (= the board edge)")
+	(descr "BOOMELE DC-005 2.0 barrel jack, 5.5 / 2.0 mm, through-hole slots (LCSC C16214 land pattern): 4 = centre pin, 3 = sleeve, 2 = switch; silkscreen kept 0.65 mm behind the jack face (= the board edge)")
 	(property "Reference" "REF**"
 		(at 0 -7.953326 0)
 		(layer "F.SilkS")

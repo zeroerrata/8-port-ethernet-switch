@@ -1,6 +1,11 @@
 (version 1)
 # Fab minimums live in Board Setup > Constraints (JLCPCB standard + margin). These rules add intent.
 
+# owner's fab limits: no track below 0.2 mm anywhere (the template's 0.127 mm fan-out rule is removed)
+(rule "track_min_owner"
+  (condition "A.Type == 'Track'")
+  (constraint track_width (min 0.2mm)))
+
 # --- power: never thinner than 0.3 mm, except a short neck-down into fine-pitch pads
 (rule "power_min_width"
   (condition "A.NetClass == 'Power'")
@@ -82,10 +87,6 @@
 # Escape from fine-pitch / BGA packages: the pair may neck down inside the IC courtyard only (keep it < 1-2 mm)
 
 # --- board rules (eth_switch8)
-# owner's fab limits: no track below 0.2 mm anywhere (the template's 0.127 mm fan-out rule is removed)
-(rule "track_min_owner"
-  (condition "A.Type == 'Track'")
-  (constraint track_width (min 0.2mm)))
 (rule "power_neckdown_at_fine_pads"
   (condition "A.NetClass == 'Power' && A.intersectsCourtyard('U*')")
   (constraint track_width (min 0.2mm)))
@@ -103,7 +104,7 @@
 (rule "diff100_uncoupled"
   (condition "A.NetClass == 'DIFF100'")
   (constraint diff_pair_uncoupled (max 10mm)))
-# the breakout itself (rule area MDI_BREAKOUT of route.py, from the RClamp front pads to the jack pins): the lines
+# the breakout itself (rule area MDI_BREAKOUT of the build script, from the RClamp front pads to the jack pins): the lines
 # leave each other for pins 2.54 mm apart; KiCad pairs the parallel pieces there and would call them a wide gap
 (rule "diff100_breakout_gap"
   (condition "A.NetClass == 'DIFF100' && A.intersectsArea('MDI_BREAKOUT')")
@@ -141,7 +142,7 @@
   (condition "A.NetClass == 'Chassis' && B.NetClass != 'Chassis' && (B.memberOfFootprint('C71') || B.memberOfFootprint('C72') || B.memberOfFootprint('R51') || B.memberOfFootprint('R52'))")
   (constraint clearance (min 0.5mm)))
 # GND pads joined solidly by a higher-priority pour (the KSZ8997 top-row GND pins by the inner pour GND_U1_inner, the buck
-# output capacitors by their stage's GND island, route.py): the board-wide GND_F joins them solid as well (its relief
+# output capacitors by their stage's GND island, the build script): the board-wide GND_F joins them solid as well (its relief
 # would find one spoke between the neighbouring pins; no change in reflow balance: the pads are solid already).
 # The input TVS D2 (SMAJ15A) gets its GND solid too: low surge path inductance, and its spoke there would neck to 0.18 mm.
 # KiCad 10 note: a "min_resolved_spokes (min N)" constraint here silently invalidates the whole rule file
@@ -155,3 +156,9 @@
   (layer In2.Cu)
   (condition "A.Type == 'Pad' && A.memberOfFootprint('J*') && (A.Pad_Number == '10' || A.Pad_Number == '11') && B.Type == 'Zone'")
   (constraint clearance (min 0.6mm)))
+# U1 pin 108 (VDD_PLLTX, 20 mA): 0.25 mm for 1.6 mm straight out of the 0.28 mm wide pin, the pad lies outside
+# the courtyard (owner 2026-12-24: accepted, this place only)
+(rule "pll_pin_108"
+  (layer "F.Cu")
+  (condition "A.NetName == '+2V15_PLL' && A.Start_X > 68.250mm && A.Start_X < 69.970mm && A.Start_Y > 34.200mm && A.Start_Y < 34.300mm && A.End_X > 68.250mm && A.End_X < 69.970mm && A.End_Y > 34.200mm && A.End_Y < 34.300mm")
+  (constraint track_width (min 0.25mm)))

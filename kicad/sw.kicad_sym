@@ -3582,7 +3582,7 @@
 				)
 			)
 		)
-		(property "Description" "DC barrel jack 5.5 / 2.0 mm, 12 V 1 A, through-hole (4 = centre pin, 2 = sleeve, 3 = switch)"
+		(property "Description" "DC barrel jack 5.5 / 2.0 mm, 12 V 1 A, through-hole (4 = centre pin, 3 = sleeve, 2 = switch, opens with a plug in)"
 			(at 0 -12.7 0)
 			(hide yes)
 			(effects
@@ -3633,7 +3633,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3651,7 +3651,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
